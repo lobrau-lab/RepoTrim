@@ -1,0 +1,6 @@
+{
+  "name": "RepoGutter",
+  "description": "GitHub repository gutter and cleaner for customizing forked repos, stripping unnecessary files, updating documentation, and exporting a runnable CLI tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
